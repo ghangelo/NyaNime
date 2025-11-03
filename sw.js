@@ -7,6 +7,8 @@ const aGuardar = [
   '/NyaNime/',
   '/NyaNime/index.html',
   '/NyaNime/detalhes.html',
+  '/NyaNime/js/main.js',
+  '/NyaNime/js/detalhes.js',
   'https://cdn.tailwindcss.com',
   'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap'
 ];
